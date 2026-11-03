@@ -2,7 +2,7 @@ manifestVersion: 1
 id: soggy-pools-aio
 category: bitcoin
 name: Soggy Pools AIO
-version: "0.2.104"
+version: "0.2.105"
 tagline: SHA-256 and Scrypt solo mining
 icon: https://raw.githubusercontent.com/SoggyHammyDev/soggy-pools-store/main/soggy-pools-aio/icon.svg
 description: >-
@@ -21,5 +21,5 @@ dependencies: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "Fixes unintended CKPool restarts following temporary node RPC or supervisor errors. Preserves active miner connections during recovery and improves diagnostic logging."
+releaseNotes: "Upgrades eCash (XEC) Bitcoin ABC from 0.33.12 to 0.34.3 for the November 15, 2026 network upgrade. Updates AMD64/ARM64 node binaries and reported node version. Existing blockchain data and mining settings are retained."
 submitter: SoggyHammyDev
