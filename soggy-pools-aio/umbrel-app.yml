@@ -2,7 +2,7 @@ manifestVersion: 1
 id: soggy-pools-aio
 category: bitcoin
 name: Soggy Pools AIO
-version: "0.2.107"
+version: "0.2.108"
 tagline: SHA-256 and Scrypt solo mining
 icon: https://raw.githubusercontent.com/SoggyHammyDev/soggy-pools-store/main/soggy-pools-aio/icon.svg
 description: >-
@@ -22,5 +22,5 @@ dependencies: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "Adds experimental, hardware-validated Cheetahcoin solo mining with native Core, RandomSpike support and Stratum port 3336. CHTA mining is disabled until selected and a payout address is configured. Block history displays rewards and progress toward the 100-confirmation maturity threshold. Retains XEC RTT alerts and existing pool settings."
+releaseNotes: "Adds Cheetahcoin Discord worker ATH and confirmed-block notifications using the standard SHA-256 webhook format, plus test webhook support. Fixes the managed CHTA connection address to display the server IP or hostname on port 3336 even before node synchronization, and adds a copy button. Existing pool settings and blockchain data are retained."
 submitter: SoggyHammyDev
