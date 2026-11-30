@@ -2,7 +2,7 @@ manifestVersion: 1
 id: soggy-pools-aio
 category: bitcoin
 name: Soggy Pools AIO
-version: "0.2.106"
+version: "0.2.107"
 tagline: SHA-256 and Scrypt solo mining
 icon: https://raw.githubusercontent.com/SoggyHammyDev/soggy-pools-store/main/soggy-pools-aio/icon.svg
 description: >-
@@ -10,6 +10,7 @@ description: >-
   merged mining, independent DigiByte Scrypt, and independent Bellscoin via AuxPoW.
   DigiByte algorithms share one node database. New pools are disabled by default.
   Includes separate workers, difficulty controls, payout settings and Discord record alerts.
+  Includes experimental Cheetahcoin (CHTA) solo mining.
   Verify block acceptance and miner compatibility before using paid rentals.
 developer: SoggyHammyDev
 website: https://github.com/SoggyHammyDev/soggy-pools-aio
@@ -21,5 +22,5 @@ dependencies: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "Adds XEC real-time target (RTT) difficulty to Discord worker ATH alerts, with separate base and RTT target progress percentages. RTT is a template snapshot at observation time; missing or invalid RTT is shown as unavailable. Updates test webhook previews. Mining logic, confirmed-block alerts, existing blockchain data and settings are unchanged."
+releaseNotes: "Adds experimental, hardware-validated Cheetahcoin solo mining with native Core, RandomSpike support and Stratum port 3336. CHTA mining is disabled until selected and a payout address is configured. Block history displays rewards and progress toward the 100-confirmation maturity threshold. Retains XEC RTT alerts and existing pool settings."
 submitter: SoggyHammyDev

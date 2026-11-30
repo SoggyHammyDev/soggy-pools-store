@@ -4,12 +4,14 @@ services:
       APP_HOST: soggy-pools-aio_server_1
       APP_PORT: 8080
   server:
-    image: ghcr.io/soggyhammydev/soggy-pools-aio:sha-ac049a947afd
+    image: ghcr.io/soggyhammydev/soggy-pools-aio:sha-41e6396e1bda
     init: true
     restart: on-failure
     stop_grace_period: 3m
     environment:
       DATA_DIR: /data
+      AIO_ENABLE_CHTA: "1"
+      AIO_CHTA_MANAGED_LIVE: "1"
     volumes:
       - ${APP_DATA_DIR}/data:/data
     ports:
@@ -25,6 +27,7 @@ services:
       - '3333:3333'
       - '3334:3334'
       - '3335:3335'
+      - "3336:3336"
       - '38330:18330'
       - '38331:18331'
       - '38332:18332'
