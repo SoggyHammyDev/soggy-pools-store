@@ -4,7 +4,7 @@ services:
       APP_HOST: soggy-pools-aio_server_1
       APP_PORT: 8080
   server:
-    image: ghcr.io/soggyhammydev/soggy-pools-aio:sha-7a235d7dcb74
+    image: ghcr.io/soggyhammydev/soggy-pools-aio:sha-504de96261cd
     init: true
     restart: on-failure
     stop_grace_period: 3m
