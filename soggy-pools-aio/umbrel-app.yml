@@ -2,7 +2,7 @@ manifestVersion: 1
 id: soggy-pools-aio
 category: bitcoin
 name: Soggy Pools AIO
-version: "0.2.109"
+version: "0.2.110"
 tagline: SHA-256 and Scrypt solo mining
 icon: https://raw.githubusercontent.com/SoggyHammyDev/soggy-pools-store/main/soggy-pools-aio/icon.svg
 description: >-
@@ -23,9 +23,8 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  A confirmed block resets only the winning worker's current best share on
-  that pool, so Discord can send new record alerts again. Lifetime Best
-  and records for other workers and pools are unchanged. Litecoin and
-  Dogecoin share one merged-mining record, and a single solve that wins
-  on both chains only resets it once.
+  Restores Reset best beside Lifetime best on the Workers tab, including
+  Cheetahcoin. The manual action clears only the selected worker's current
+  and lifetime best on that pool and rearms its Discord record alerts.
+  Confirmed blocks still reset only the winning worker's current best.
 submitter: SoggyHammyDev
