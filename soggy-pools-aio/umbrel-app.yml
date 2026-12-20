@@ -2,7 +2,7 @@ manifestVersion: 1
 id: soggy-pools-aio
 category: bitcoin
 name: Soggy Pools AIO
-version: "0.2.110"
+version: "0.2.111"
 tagline: SHA-256 and Scrypt solo mining
 icon: https://raw.githubusercontent.com/SoggyHammyDev/soggy-pools-store/main/soggy-pools-aio/icon.svg
 description: >-
@@ -23,8 +23,13 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Restores Reset best beside Lifetime best on the Workers tab, including
-  Cheetahcoin. The manual action clears only the selected worker's current
-  and lifetime best on that pool and rearms its Discord record alerts.
-  Confirmed blocks still reset only the winning worker's current best.
+  Updates Bitcoin Cash Node (BCH) to v29.2.0 and Bitcoin Cash II (BCH2)
+  to mandatory v27.0.4 from its official GitLab source. Includes
+  BCH2 compiler compatibility fixes for AMD64 and ARM64. Both image builds
+  and automated controller and UI tests passed. Existing mining ports,
+  payout settings, worker records and persistent data mounts are unchanged.
+  Remove excessiveblocksize from any custom BCH network.conf before restart.
+  BCH2 nodes upgrading from older versions in prune mode or past height
+  92,736 require a one-time reindex per upstream instructions; already upgraded
+  healthy BCH2 nodes do not need to reindex solely for this rebuild.
 submitter: SoggyHammyDev
