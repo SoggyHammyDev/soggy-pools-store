@@ -2,7 +2,7 @@ manifestVersion: 1
 id: soggy-pools-aio
 category: bitcoin
 name: Soggy Pools AIO
-version: "0.2.111"
+version: "0.2.112"
 tagline: SHA-256 and Scrypt solo mining
 icon: https://raw.githubusercontent.com/SoggyHammyDev/soggy-pools-store/main/soggy-pools-aio/icon.svg
 description: >-
@@ -23,13 +23,14 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Updates Bitcoin Cash Node (BCH) to v29.2.0 and Bitcoin Cash II (BCH2)
-  to mandatory v27.0.4 from its official GitLab source. Includes
-  BCH2 compiler compatibility fixes for AMD64 and ARM64. Both image builds
-  and automated controller and UI tests passed. Existing mining ports,
-  payout settings, worker records and persistent data mounts are unchanged.
-  Remove excessiveblocksize from any custom BCH network.conf before restart.
-  BCH2 nodes upgrading from older versions in prune mode or past height
-  92,736 require a one-time reindex per upstream instructions; already upgraded
-  healthy BCH2 nodes do not need to reindex solely for this rebuild.
+  Adds expandable Block odds to each SHA-256 and Scrypt card, including
+  live pool probabilities for 1 hour, 24 hours, 7 days and 30 days,
+  estimated average block time, custom hashrate and per-worker estimates.
+  Merged LTC and DOGE use their independent targets; DigiByte uses its
+  algorithm-specific target. CHTA estimates are conditional on current work,
+  and XEC estimates are base-target only, excluding RTT. Missing or stale
+  data is not treated as a valid estimate. Both architecture builds and
+  controller/UI tests passed. Existing mining ports, payouts, and data mounts
+  are unchanged. Nodes remain BCHN 29.2.0 and BCH2 27.0.4; older BCH2 nodes
+  may need a one-time reindex as described in the previous release.
 submitter: SoggyHammyDev
